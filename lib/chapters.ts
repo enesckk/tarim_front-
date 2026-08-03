@@ -192,10 +192,9 @@ export const CHAPTERS: Chapter[] = [
     ],
     description: 'Şehitkamil Tarım Ekosistemi güvencesiyle üreticinin emeğini işleyip doğrudan halkımızın sofrasına ulaştırıyoruz.',
     accent: 'gold',
-    serif: true,
     image: '/chapters/pazara.png',
     icon: 'pazara',
-    cta: { label: 'Pazara Giden Yolu İzle' },
+    cta: { label: 'Kurumsal İletişim & Başvuru', sub: 'Aşağı Kaydır' },
     scene: 'product',
   },
 ]

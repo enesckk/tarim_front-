@@ -16,10 +16,14 @@ const playfair = Playfair_Display({
 })
 
 export const metadata: Metadata = {
-  title: 'Şehitkamil Tarım Ekosistemi',
+  title: 'Şehitkamil Tarım Ekosistemi • Strateji ve Geliştirme Merkezi',
   description:
     'Atıl araziler, üretimin geleceğine dönüşüyor. Yerli ve milli tohumdan sofralara uzanan sinematik tarım ekosistemi deneyimi.',
   generator: 'v0.app',
+  icons: {
+    icon: '/logo/sehitkamil-logo-dark.png',
+    apple: '/logo/sehitkamil-logo-dark.png',
+  },
 }
 
 export const viewport: Viewport = {
